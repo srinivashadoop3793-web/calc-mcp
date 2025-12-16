@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "calc-mcp": {
+      "command": "uv",
+      "args": [
+        "run",
+        "C:\\SrinivasMuppu\\GenerativeAI\\Practivals\\calc-mcp\\.venv\\Scripts\\python.exe",
+        "C:\\SrinivasMuppu\\GenerativeAI\\Practivals\\calc-mcp\\calc.py"
+      ],
+      "cwd": "C:\\SrinivasMuppu\\GenerativeAI\\Practivals\\calc-mcp"      
+    }
+  }
+}
