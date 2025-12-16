@@ -1,7 +1,7 @@
 from mcp.server.fastmcp import FastMCP
 
 # Initialize FastMCP server
-mcp = FastMCP(name="calc-mcp", description="A simple calculator MCP server")
+mcp =  FastMCP(name="calc-mcp", description="A simple calculator MCP server")
 
 @mcp.tool()
 def add(a:int|float, b:int|float) -> int|float:
